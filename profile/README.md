@@ -23,7 +23,7 @@ In CI: [attackscout-agent-action](https://github.com/AttackScout/attackscout-age
 
 ## The free check, from the outside
 
-[attackscout.com](https://attackscout.com/en?utm_source=github&utm_medium=org_profile&utm_campaign=org) gives a site a grade from A to F and a fix for each finding: certificate, email protection (SPF, DKIM, DMARC), security headers, exposed files, domain expiry. No account needed.
+[attackscout.com](https://attackscout.com/en?utm_source=github&utm_medium=org_profile&utm_campaign=org) gives a site a grade from A to F and a fix for each finding: certificate, email protection (SPF, DKIM, DMARC), security headers, domain expiry. No account needed.
 
 ## Also here
 
